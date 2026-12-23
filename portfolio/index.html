@@ -540,9 +540,9 @@
             padding: 1.5rem 0;
             border-bottom: 1px dashed var(--ink-faint);
         }
-        .service h3 { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.3; }
-        .service p { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink-light); }
-        .service a {
+        .service h3, .research h3 { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.3; }
+        .service p, .research p { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink-light); }
+        .service a, .research a {
             font-family: var(--font-mono);
             font-size: 0.8rem;
             color: var(--ink);
@@ -550,7 +550,10 @@
             border-bottom: 1px solid var(--accent);
         }
         .service a { justify-self: start; }
-        .service a:hover { color: var(--accent); }
+        .service a:hover, .research a:hover { color: var(--accent); }
+
+        .research { margin-top: 4rem; padding-top: 1.5rem; border-top: 2px solid var(--ink); max-width: 720px; }
+        .research p { margin: 0.5rem 0 1rem; }
 
         .process-list {
             font-family: var(--font-serif);
@@ -1090,6 +1093,15 @@
                 </article>
 
             </div>
+
+            <aside class="research" aria-labelledby="research-title">
+                <h3 id="research-title">Published research</h3>
+                <p>
+                    Deep Learning for Canine Cardiac Radiography: a systematic review of AI methods that measure
+                    a dog's heart size from X-rays, screening 3,729 records. The Veterinary Journal (Elsevier, Q1), 2026. Second author.
+                </p>
+                <a href="https://doi.org/10.1016/j.tvjl.2026.106797" target="_blank" rel="noopener">Read the paper →</a>
+            </aside>
         </section>
 
         <hr class="divider">
@@ -1125,8 +1137,8 @@
                         and "other people rely on it." That's where most projects get stuck, and it's the part I enjoy.
                     </p>
                     <p>
-                        I'm also doing an M.Tech in Data Science at PDEU, interning at a national-level geospatial
-                        research institute, and I'm second author on a Q1 Elsevier paper on deep learning.
+                        I'm also doing an M.Tech in Data Science at PDEU and interning at a national-level geospatial
+                        research institute.
                     </p>
                 </div>
                 <div class="side-note">
@@ -1237,15 +1249,6 @@
             </div>
             <div class="timeline">
                 <div class="timeline-item">
-                    <div class="timeline-date">Sep — Nov 2026</div>
-                    <div class="timeline-title">AWS Cloud Quest Training Badges</div>
-                    <div class="timeline-org">Amazon Web Services</div>
-                    <div class="timeline-desc">
-                        Generative AI Practitioner, Machine Learning, and Cloud Practitioner. Training badges, not
-                        certifications.
-                    </div>
-                </div>
-                <div class="timeline-item">
                     <div class="timeline-date">Jun 2026 — Present</div>
                     <div class="timeline-title">Data Science & AI Intern</div>
                     <div class="timeline-org">National-level geospatial research institute, Gandhinagar</div>
@@ -1256,17 +1259,6 @@
                             <li>Trained a physics-informed neural network (PINN) for rainfall prediction and a SAR-based flood-detection model to validate simulations</li>
                             <li>Prototyping GNN surrogate models that emulate the hydraulic simulator on new terrain without rebuilding the pipeline</li>
                         </ul>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-date">Jul 2026</div>
-                    <div class="timeline-title">Co-author, Q1 Elsevier Journal</div>
-                    <div class="timeline-org">The Veterinary Journal — Deep Learning for Canine Cardiac Radiography</div>
-                    <div class="timeline-desc">
-                        Second author on a systematic review of automated Vertebral Heart Score estimation,
-                        screening 3,729 records across three databases. EfficientNet-B3/B7 and transfer learning
-                        came out on top for limited veterinary imaging datasets.
-                        <a href="https://doi.org/10.1016/j.tvjl.2026.106797" target="_blank" style="color: var(--accent)">Read the paper →</a>
                     </div>
                 </div>
                 <div class="timeline-item">
