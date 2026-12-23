@@ -4,7 +4,8 @@
     <meta charset="UTF-8">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prit Mayani — mostly breaks things until they work</title>
+    <title>Prit Mayani — freelance AI, data and app developer</title>
+    <meta name="description" content="Freelance developer for AI assistants, machine learning APIs, data pipelines, maps, and Python or Flutter apps. See projects and client reviews.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -357,7 +358,6 @@
             transition: all 0.3s;
         }
         .project-item:nth-child(even) {
-            grid-template-columns: 1.3fr 1fr;
             direction: rtl;
         }
         .project-item:nth-child(even) > * { direction: ltr; }
@@ -524,6 +524,49 @@
             margin-top: 0.15rem;
         }
 
+        .services-list { border-top: 2px solid var(--ink); }
+        .service {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr 15rem;
+            gap: 2rem;
+            align-items: baseline;
+            padding: 1.5rem 0;
+            border-bottom: 1px dashed var(--ink-faint);
+        }
+        .service h3 { font-family: var(--font-serif); font-size: 1.3rem; font-weight: 600; line-height: 1.3; }
+        .service p { font-family: var(--font-serif); font-size: 1.05rem; color: var(--ink-light); }
+        .service a {
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            color: var(--ink);
+            text-decoration: none;
+            border-bottom: 1px solid var(--accent);
+        }
+        .service a { justify-self: start; }
+        .service a:hover { color: var(--accent); }
+
+        .process-list {
+            font-family: var(--font-serif);
+            font-size: 1.1rem;
+            color: var(--ink-light);
+            max-width: 720px;
+            padding-left: 1.5rem;
+        }
+        .process-list li { margin-bottom: 1.25rem; padding-left: 0.5rem; }
+        .process-list li::marker { font-family: var(--font-mono); font-weight: 700; color: var(--accent); }
+        .process-list strong { color: var(--ink); font-weight: 600; }
+
+        .useful {
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            color: var(--ink-light);
+            border-top: 1px dashed var(--ink-faint);
+            padding-top: 1rem;
+            margin-bottom: 1.25rem;
+        }
+        .useful strong { color: var(--ink); font-weight: 600; }
+        .project-item { scroll-margin-top: 1.5rem; }
+
         .timeline {
             position: relative;
             padding-left: 2rem;
@@ -647,6 +690,9 @@
             .testimonial-card { transform: none !important; }
             .nav-links { gap: 1rem; font-size: 0.75rem; }
             section { padding: 3rem 0; }
+            .service { grid-template-columns: 1fr; gap: 0.5rem; }
+            .service a { justify-self: start; }
+            .nav-links { flex-wrap: wrap; }
         }
     </style>
 </head>
@@ -656,295 +702,77 @@
         <nav>
             <a href="#" class="nav-name">prit_mayani</a>
             <ul class="nav-links">
-                <li><a href="#about">about</a></li>
+                <li><a href="#services">services</a></li>
+                <li><a href="#words">reviews</a></li>
                 <li><a href="#work">work</a></li>
-                <li><a href="#words">words</a></li>
-                <li><a href="#history">history</a></li>
+                <li><a href="#about">about</a></li>
                 <li><a href="#contact">contact</a></li>
             </ul>
         </nav>
 
         <section class="hero">
             <h1>
-                I'm Prit Mayani, and I build data systems that <em>actually ship</em> to production.
+                I'm Prit Mayani. I build AI tools, data pipelines and apps you can <em>actually use</em>.
             </h1>
             <div class="hero-body">
                 <div class="hero-text">
                     <p>
-                        Most ML portfolios stop at Jupyter notebooks. Mine doesn't — I've spent more time debugging 
-                        <strong>Kafka consumer lag</strong> than tuning learning rates, and I'm weirdly proud of that.
+                        I'm a freelance developer. Bring me a manual task, a pile of data, or an app idea, and I'll
+                        turn it into <strong>working software</strong>: with an interface, an API, and instructions for running it.
                     </p>
                     <p>
-                        Currently doing my M.Tech in Data Science at PDEU. I work on the boring-but-important stuff: 
-                        streaming pipelines, model monitoring, feature stores, and the glue code that keeps 
-                        "AI" from falling over at 2 AM.
+                        Clients in Canada, the US, the UK and Singapore have hired me for Python, Django and mobile app
+                        work. My recent projects are AI agents, machine learning and flood mapping.
                     </p>
                     <div class="hero-actions">
-                        <a href="#work" class="btn btn-primary">See the messy stuff →</a>
+                        <a href="#contact" class="btn btn-primary">Tell me about your project →</a>
+                        <a href="#work" class="btn">See my work</a>
                     </div>
                 </div>
                 <div class="status-card">
                     <span class="label">Currently</span>
-                    Fighting with Spark executor memory on a fraud detection pipeline. 
-                    Also learning why you should never use `repartition(1)` in production. 
+                    Open to freelance projects, alongside my M.Tech in Data Science and an AI internship.
                     <br><br>
-                    <span style="color: var(--ink-faint)">— Last updated May 2026</span>
+                    Not sure if your idea needs AI? Ask me. Sometimes a simple script is the better answer.
+                    <br><br>
+                    <span style="color: var(--ink-faint)">— Last updated Dec 2026</span>
                 </div>
             </div>
         </section>
 
         <hr class="divider">
 
-        <section id="about">
+        <section id="services">
             <div class="section-header">
                 <span class="section-num">01</span>
-                <h2 class="section-title">About <span>me</span></h2>
+                <h2 class="section-title">What I can <span>build for you</span></h2>
             </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <p>
-                        I got into data science because I liked breaking things. Now I get paid (well, stipended) 
-                        to break Spark clusters and fix them before anyone notices.
-                    </p>
-                    <p>
-                        My sweet spot is the <span class="highlight">messy middle</span> between "it works on my laptop" 
-                        and "it's running on Kubernetes." I've hand-rolled feature pipelines in Scala, debugged 
-                        PyTorch CUDA errors at 3 AM, and explained to stakeholders why AUC-ROC isn't the only metric 
-                        that matters.
-                    </p>
-                    <p>
-                        When I'm not staring at Grafana dashboards, I'm probably arguing about whether 
-                        LightGBM is underrated or trying to get a VITON-HD model to run on a GPU with 6GB VRAM.
-                    </p>
+            <div class="services-list">
+                <div class="service">
+                    <h3>AI assistants and agents</h3>
+                    <p>Tools that answer questions from your documents or code, do research, or handle multi-step tasks, and ask before doing anything risky.</p>
+                    <a href="#p-mimir">Example: Mimir →</a>
                 </div>
-                <div class="side-note">
-                    <span class="prompt">$</span> <span class="cmd">cat</span> tools_i_actually_use.txt<br><br>
-                    spark, kafka, pytorch<br>
-                    fastapi, docker, git (obviously)<br>
-                    vim (yes, really)<br>
-                    too many browser tabs<br><br>
-                    <span class="prompt">$</span> <span class="cmd">cat</span> tools_i_tweet_about.txt<br><br>
-                    kubernetes, kubeflow, "AI"<br><br>
-                    <span style="color: var(--ink-faint)"># there's a difference</span>
+                <div class="service">
+                    <h3>Machine learning you can call</h3>
+                    <p>A model trained on your data for text, images or tables, delivered as an API or a small dashboard instead of a notebook.</p>
+                    <a href="#p-news">Example: news classifier →</a>
                 </div>
-            </div>
-        </section>
-
-        <hr class="divider">
-
-        <section id="skills">
-            <div class="section-header">
-                <span class="section-num">02</span>
-                <h2 class="section-title">Things I <span>use</span></h2>
-            </div>
-            <div class="skills-area">
-                <div class="skill-group">
-                    <h3>The daily drivers</h3>
-                    <div class="skill-tags">
-                        <span class="tag fav">Python</span>
-                        <span class="tag fav">Apache Spark</span>
-                        <span class="tag fav">PyTorch</span>
-                        <span class="tag fav">Kafka</span>
-                        <span class="tag fav">FastAPI</span>
-                        <span class="tag fav">SQL</span>
-                        <span class="tag fav">Docker</span>
-                        <span class="tag fav">Git</span>
-                    </div>
+                <div class="service">
+                    <h3>Data pipelines</h3>
+                    <p>Collecting, cleaning and scoring data automatically, in batches or as it arrives, so nobody has to copy spreadsheets around.</p>
+                    <a href="#p-fraud">Example: fraud detection →</a>
                 </div>
-                <div class="skill-group">
-                    <h3>ML & Deep Learning</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Scikit-learn</span>
-                        <span class="tag">XGBoost</span>
-                        <span class="tag">LightGBM</span>
-                        <span class="tag">Transformers</span>
-                        <span class="tag">XLM-RoBERTa</span>
-                        <span class="tag">SBERT</span>
-                        <span class="tag">Feature Engineering</span>
-                    </div>
+                <div class="service">
+                    <h3>Maps and satellite data</h3>
+                    <p>Rainfall, terrain and flood analysis, turned into interactive maps that people without GIS training can read.</p>
+                    <a href="#p-assam">Example: Assam flood maps →</a>
                 </div>
-                <div class="skill-group">
-                    <h3>Big Data & MLOps</h3>
-                    <div class="skill-tags">
-                        <span class="tag">HDFS</span>
-                        <span class="tag">Hadoop</span>
-                        <span class="tag">Kubernetes (k3s)</span>
-                        <span class="tag">Kubeflow</span>
-                        <span class="tag">Prometheus</span>
-                        <span class="tag">Grafana</span>
-                        <span class="tag">Databricks</span>
-                    </div>
+                <div class="service">
+                    <h3>Web and mobile apps</h3>
+                    <p>Python and Django back ends, and Flutter apps for Android and iOS.</p>
+                    <a href="#words">See client reviews →</a>
                 </div>
-                <div class="skill-group">
-                    <h3>Vision & Viz</h3>
-                    <div class="skill-tags">
-                        <span class="tag">SegFormer</span>
-                        <span class="tag">MediaPipe</span>
-                        <span class="tag">Power BI</span>
-                        <span class="tag">Tableau</span>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <hr class="divider">
-
-        <section id="work">
-            <div class="section-header">
-                <span class="section-num">03</span>
-                <h2 class="section-title">Stuff I <span>built</span></h2>
-            </div>
-            <div class="projects-list">
-
-                <article class="project-item">
-                    <div class="project-meta">
-                        <h3 class="project-title">Real-Time Bank Fraud Detection</h3>
-                        <div class="project-metrics">
-                            <span><span class="num">0.89</span><span class="lbl">AUC-ROC</span></span>
-                            <span><span class="num">0.63</span><span class="lbl">KS Stat</span></span>
-                            <span><span class="num">&lt;100ms</span><span class="lbl">Latency</span></span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Spark</span>
-                            <span>Scala</span>
-                            <span>Kafka</span>
-                            <span>HDFS</span>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-desc">
-                            <p>
-                                Built this because I was tired of seeing fraud detection demos that only work on CSV files. 
-                                This thing consumes live transactions from Kafka, runs feature engineering in Spark Structured Streaming, 
-                                and scores events with a GBT classifier before the user even sees their debit notification.
-                            </p>
-                            <p>
-                                The 1.1% fraud rate meant I had to get creative with class weights and median imputation. 
-                                AUC-ROC of 0.89 doesn't sound sexy until you realize it's on streaming data with real concept drift.
-                            </p>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Prit2341/bank-fraud-bigdata" target="_blank">GitHub →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-item">
-                    <div class="project-meta">
-                        <h3 class="project-title">Multilingual Fake News Detector</h3>
-                        <div class="project-metrics">
-                            <span><span class="num">99.71%</span><span class="lbl">Accuracy</span></span>
-                            <span><span class="num">0.9999</span><span class="lbl">AUC</span></span>
-                        </div>
-                        <div class="project-tags">
-                            <span>FastAPI</span>
-                            <span>XLM-R</span>
-                            <span>SBERT</span>
-                            <span>Docker</span>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-desc">
-                            <p>
-                                An MLOps pipeline that actually has tests. Ingests news articles in multiple languages, 
-                                generates embeddings with Sentence-BERT, and runs an ensemble of LightGBM + fine-tuned XLM-RoBERTa.
-                            </p>
-                            <p>
-                                Served through a FastAPI API with request logging, model versioning, and enough Prometheus metrics 
-                                to make your DevOps team cry tears of joy. The 99.71% accuracy is nice, but I'm prouder of the 
-                                Dockerfile being under 200MB.
-                            </p>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Prit2341/Fake-News-Detection-System" target="_blank">GitHub →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-item">
-                    <div class="project-meta">
-                        <h3 class="project-title">Image Super-Resolution</h3>
-                        <div class="project-metrics">
-                            <span><span class="num">38.48</span><span class="lbl">PSNR</span></span>
-                            <span><span class="num">0.99</span><span class="lbl">SSIM</span></span>
-                        </div>
-                        <div class="project-tags">
-                            <span>PyTorch</span>
-                            <span>Autoencoder</span>
-                            <span>Prometheus</span>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-desc">
-                            <p>
-                                Convolutional autoencoder trained on 100K real-world noisy images. Takes a grainy 48×48 thumbnail 
-                                and spits out a clean 96×96 version. 
-                            </p>
-                            <p>
-                                Full MLOps stack because why not: FastAPI for serving, Docker Compose for orchestration, 
-                                Prometheus + Grafana for monitoring, GitHub Actions for CI. Probably over-engineered for a student project. 
-                                No regrets.
-                            </p>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Prit2341/Image-Denoising-2x-Super-Resolution-System" target="_blank">GitHub →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-item">
-                    <div class="project-meta">
-                        <h3 class="project-title">VITON-HD Virtual Try-On</h3>
-                        <div class="project-tags">
-                            <span>SegFormer</span>
-                            <span>MediaPipe</span>
-                            <span>CUDA</span>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-desc">
-                            <p>
-                                Built a virtual try-on system using the VITON-HD architecture. Integrated SegFormer for human parsing 
-                                and MediaPipe for pose estimation so the clothes actually fit the body instead of floating in space.
-                            </p>
-                            <p>
-                                Had to do some sketchy memory optimizations to get it training on a single consumer GPU. 
-                                Self-attention is great until you run out of VRAM.
-                            </p>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Prit2341/Virtual-try-on" target="_blank">GitHub →</a>
-                        </div>
-                    </div>
-                </article>
-
-                <article class="project-item">
-                    <div class="project-meta">
-                        <h3 class="project-title">SME Loan Default Predictor</h3>
-                        <div class="project-tags">
-                            <span>Risk Modeling</span>
-                            <span>EDA</span>
-                            <span>Ensemble</span>
-                        </div>
-                    </div>
-                    <div>
-                        <div class="project-desc">
-                            <p>
-                                Credit risk model on LendingClub data from 2007–2018. Compared Logistic Regression, Random Forest, 
-                                and Gradient Boosting. Did way too much EDA and found that debt-to-income ratio and loan grade 
-                                basically tell the whole story.
-                            </p>
-                            <p>
-                                Translated the model output into a risk scoring logic that lenders could actually use. 
-                                Sometimes the simplest model in production beats the fanciest one in a notebook.
-                            </p>
-                        </div>
-                        <div class="project-links">
-                            <a href="https://github.com/Prit2341/SME-loan-Prediction" target="_blank">GitHub →</a>
-                        </div>
-                    </div>
-                </article>
-
             </div>
         </section>
 
@@ -952,8 +780,8 @@
 
         <section id="words">
             <div class="section-header">
-                <span class="section-num">04</span>
-                <h2 class="section-title">Kind <span>words</span></h2>
+                <span class="section-num">02</span>
+                <h2 class="section-title">What clients <span>say</span></h2>
             </div>
             <div class="testimonials-grid">
 
@@ -1024,25 +852,428 @@
 
         <hr class="divider">
 
-        <section id="history">
+        <section id="work">
+            <div class="section-header">
+                <span class="section-num">03</span>
+                <h2 class="section-title">Recent <span>work</span></h2>
+            </div>
+            <div class="projects-list">
+
+                <article class="project-item" id="p-mimir">
+                    <div class="project-meta">
+                        <h3 class="project-title">Mimir: a Terminal Agent on Open Models</h3>
+                        <div class="project-metrics">
+                            <span><span class="num">395k → 6k</span><span class="lbl">Prompt tokens*</span></span>
+                            <span><span class="num">34</span><span class="lbl">Models</span></span>
+                        </div>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>LLM Agents</span>
+                            <span>SQLite</span>
+                            <span>Code Graph</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                A coding and research agent for the terminal. It remembers each project between
+                                sessions, builds a graph of the code so it can answer "what breaks if I change this?", and
+                                asks before it runs a shell command.
+                            </p>
+                            <p>
+                                Every model call re-sends the whole conversation, so Mimir is built around reading less:
+                                project briefs, file outlines, and only the lines that match the question.
+                                12 of the 34 models are free.
+                            </p>
+                            <p><small>* Asking it to read and explain its own repo, before and after.</small></p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> an AI assistant that works with your own files, code or research.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/mimir_CLI" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item" id="p-assam">
+                    <div class="project-meta">
+                        <h3 class="project-title">Assam Flood Risk Digital Twin</h3>
+                        <div class="project-metrics">
+                            <span><span class="num">0.94–0.97</span><span class="lbl">Held-out AUC*</span></span>
+                            <span><span class="num">~0.1s</span><span class="lbl">Per flood map</span></span>
+                        </div>
+                        <div class="project-tags">
+                            <span>GNN</span>
+                            <span>HEC-RAS 2D</span>
+                            <span>Sentinel-1</span>
+                            <span>ERA5</span>
+                            <span>FastAPI</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                My thesis project. For four flood-prone districts in Assam it forecasts rain, maps which areas are
+                                likely to flood, and simulates where the water goes. A graph neural network copies the physics
+                                simulator, so a map takes about 0.1 seconds instead of minutes.
+                            </p>
+                            <p>
+                                The honest part: the GNN is scored against the simulator, not against real floods, and the simulator
+                                over-floods flat farmland. The README lists what doesn't work as carefully as what does.
+                            </p>
+                            <p><small>* Flood susceptibility model.</small></p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> environmental or location data turned into maps and forecasts.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/assam-flood-risk" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item" id="p-fraud">
+                    <div class="project-meta">
+                        <h3 class="project-title">Real-Time Bank Fraud Detection</h3>
+                        <div class="project-metrics">
+                            <span><span class="num">0.89</span><span class="lbl">AUC-ROC</span></span>
+                            <span><span class="num">0.63</span><span class="lbl">KS Stat</span></span>
+                        </div>
+                        <div class="project-tags">
+                            <span>Spark</span>
+                            <span>Scala</span>
+                            <span>Kafka</span>
+                            <span>HDFS</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                Built this because I was tired of seeing fraud detection demos that only work on CSV files. 
+                                This one trains a GBT classifier on 1M transactions, then loads it into a Spark Structured Streaming
+                                job that reads transactions from Kafka, scores them, and writes the predictions back out.
+                            </p>
+                            <p>
+                                Only 1.1% of transactions are fraud, so I used class weights and split by time: train on the first
+                                six months, test on the last two. The 0.89 AUC-ROC is on those later months.
+                            </p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> live data checked and flagged as it arrives.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/bank-fraud-bigdata" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item" id="p-news">
+                    <div class="project-meta">
+                        <h3 class="project-title">Multilingual Fake News Detector</h3>
+                        <div class="project-metrics">
+                            <span><span class="num">99.71%</span><span class="lbl">Accuracy</span></span>
+                            <span><span class="num">0.9999</span><span class="lbl">AUC</span></span>
+                        </div>
+                        <div class="project-tags">
+                            <span>FastAPI</span>
+                            <span>XLM-R</span>
+                            <span>SBERT</span>
+                            <span>Docker</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                Classifies news articles in multiple languages. Sentence-BERT embeddings feed a LightGBM model,
+                                which is ensembled with a fine-tuned XLM-RoBERTa that I squeezed onto a 4GB GPU.
+                            </p>
+                            <p>
+                                Served through a FastAPI API with a small dashboard, packaged in Docker. The 99.71% is on this
+                                dataset of 8,771 articles, so read it as a benchmark score, not a promise about tomorrow's news.
+                            </p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> text sorted or labelled automatically, in more than one language.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/Fake-News-Detection-System" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item" id="p-image">
+                    <div class="project-meta">
+                        <h3 class="project-title">Image Denoising + 2x Super-Resolution</h3>
+                        <div class="project-metrics">
+                            <span><span class="num">38.48 dB</span><span class="lbl">PSNR*</span></span>
+                            <span><span class="num">0.99</span><span class="lbl">SSIM*</span></span>
+                        </div>
+                        <div class="project-tags">
+                            <span>PyTorch</span>
+                            <span>Autoencoder</span>
+                            <span>Prometheus</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                Convolutional autoencoders trained on 100K STL-10 images. One cleans up noisy images; the other takes
+                                a grainy 48×48 thumbnail and spits out a clean 96×96 version.
+                            </p>
+                            <p>
+                                Full MLOps stack because why not: FastAPI for serving, Docker Compose for orchestration, 
+                                Prometheus + Grafana for monitoring, GitHub Actions for CI. Probably over-engineered for a student project. 
+                                No regrets.
+                            </p>
+                            <p><small>* Denoising model on salt &amp; pepper noise, its best case.</small></p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> images cleaned up or enlarged, with the service monitored.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/Image-Denoising-2x-Super-Resolution-System" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item" id="p-tryon">
+                    <div class="project-meta">
+                        <h3 class="project-title">VITON-HD Virtual Try-On</h3>
+                        <div class="project-tags">
+                            <span>SegFormer</span>
+                            <span>MediaPipe</span>
+                            <span>CUDA</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                Built and compared several virtual try-on architectures, VITON-HD among them. Integrated SegFormer for human parsing 
+                                and MediaPipe for pose estimation so the clothes actually fit the body instead of floating in space.
+                            </p>
+                            <p>
+                                Had to do some sketchy memory optimizations to get it training on a single Kaggle GPU. 
+                                Self-attention is great until you run out of VRAM.
+                            </p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> computer vision for fashion or product photos.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/Virtual-try-on" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-item" id="p-loan">
+                    <div class="project-meta">
+                        <h3 class="project-title">Loan Rejection Predictor</h3>
+                        <div class="project-tags">
+                            <span>Scikit-learn</span>
+                            <span>EDA</span>
+                            <span>Ensemble</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="project-desc">
+                            <p>
+                                Predicts whether a loan application gets rejected, and why, using LendingClub data from 2007–2018.
+                                Compared Logistic Regression, Random Forest, and Gradient Boosting.
+                            </p>
+                            <p>
+                                Did way too much EDA. The surprise: employment length mattered more to the model than the
+                                applicant's risk score.
+                            </p>
+                        </div>
+                        <p class="useful"><strong>Useful if you need</strong> predictions from business data, with the reasons behind them.</p>
+                        <div class="project-links">
+                            <a href="https://github.com/Prit2341/SME-loan-Prediction" target="_blank">GitHub →</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section id="process">
+            <div class="section-header">
+                <span class="section-num">04</span>
+                <h2 class="section-title">How we'd <span>work</span></h2>
+            </div>
+            <ol class="process-list">
+                <li><strong>You describe the problem.</strong> Plain words are fine. I'll ask questions until I understand it.</li>
+                <li><strong>We agree the scope in writing.</strong> What gets built, what it costs, when it's due, and what isn't included.</li>
+                <li><strong>You see it as it's built.</strong> Working versions along the way, so changes come early.</li>
+                <li><strong>You get everything.</strong> The code, setup instructions, and a straight answer about what it can't do.</li>
+            </ol>
+        </section>
+
+        <hr class="divider">
+
+        <section id="about">
             <div class="section-header">
                 <span class="section-num">05</span>
+                <h2 class="section-title">About <span>me</span></h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I started with client work in Python, Django and Flutter, then moved into data science because
+                        I liked breaking things and working out why they broke.
+                    </p>
+                    <p>
+                        My sweet spot is the <span class="highlight">messy middle</span> between "it works on my laptop"
+                        and "other people rely on it." That's where most projects get stuck, and it's the part I enjoy.
+                    </p>
+                    <p>
+                        I'm also doing an M.Tech in Data Science at PDEU, interning at a national-level geospatial
+                        research institute, and I'm second author on a Q1 Elsevier paper on deep learning.
+                    </p>
+                </div>
+                <div class="side-note">
+                    <span class="prompt">$</span> <span class="cmd">cat</span> tools_i_actually_use.txt<br><br>
+                    spark, kafka, pytorch<br>
+                    fastapi, docker, git (obviously)<br>
+                    qgis, grass gis, hec-ras<br>
+                    vim (yes, really)<br>
+                    too many browser tabs<br><br>
+                    <span class="prompt">$</span> <span class="cmd">cat</span> tools_i_tweet_about.txt<br><br>
+                    kubernetes, kubeflow, "AI"<br><br>
+                    <span style="color: var(--ink-faint)"># there's a difference</span>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section id="skills">
+            <div class="section-header">
+                <span class="section-num">06</span>
+                <h2 class="section-title">Things I <span>use</span></h2>
+            </div>
+            <div class="skills-area">
+                <div class="skill-group">
+                    <h3>The daily drivers</h3>
+                    <div class="skill-tags">
+                        <span class="tag fav">Python</span>
+                        <span class="tag fav">Apache Spark</span>
+                        <span class="tag fav">PyTorch</span>
+                        <span class="tag fav">Kafka</span>
+                        <span class="tag fav">FastAPI</span>
+                        <span class="tag fav">SQL</span>
+                        <span class="tag fav">Docker</span>
+                        <span class="tag fav">Git</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>ML & Deep Learning</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Scikit-learn</span>
+                        <span class="tag">XGBoost</span>
+                        <span class="tag">LightGBM</span>
+                        <span class="tag">Transformers</span>
+                        <span class="tag">XLM-RoBERTa</span>
+                        <span class="tag">SBERT</span>
+                        <span class="tag">Feature Engineering</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Big Data & MLOps</h3>
+                    <div class="skill-tags">
+                        <span class="tag">HDFS</span>
+                        <span class="tag">Hadoop</span>
+                        <span class="tag">Kubernetes (k3s)</span>
+                        <span class="tag">Kubeflow</span>
+                        <span class="tag">Prometheus</span>
+                        <span class="tag">Grafana</span>
+                        <span class="tag">Databricks</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Web & Mobile Apps</h3>
+                    <div class="skill-tags">
+                        <span class="tag">Django</span>
+                        <span class="tag">Flutter</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Vision & Viz</h3>
+                    <div class="skill-tags">
+                        <span class="tag">SegFormer</span>
+                        <span class="tag">MediaPipe</span>
+                        <span class="tag">Power BI</span>
+                        <span class="tag">Tableau</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Geospatial & Physics-Informed ML</h3>
+                    <div class="skill-tags">
+                        <span class="tag fav">QGIS</span>
+                        <span class="tag fav">GRASS GIS</span>
+                        <span class="tag">HEC-HMS</span>
+                        <span class="tag">HEC-RAS</span>
+                        <span class="tag">Google Earth Engine</span>
+                        <span class="tag">ERA5 / IMERG</span>
+                        <span class="tag">PINNs</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>LLMs & Agents</h3>
+                    <div class="skill-tags">
+                        <span class="tag">LangChain</span>
+                        <span class="tag">RAG</span>
+                        <span class="tag">ChromaDB</span>
+                        <span class="tag">Multi-Agent Systems</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="divider">
+
+        <section id="history">
+            <div class="section-header">
+                <span class="section-num">07</span>
                 <h2 class="section-title">Where I've <span>been</span></h2>
             </div>
             <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">Sep — Nov 2026</div>
+                    <div class="timeline-title">AWS Cloud Quest Training Badges</div>
+                    <div class="timeline-org">Amazon Web Services</div>
+                    <div class="timeline-desc">
+                        Generative AI Practitioner, Machine Learning, and Cloud Practitioner. Training badges, not
+                        certifications.
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Jun 2026 — Present</div>
+                    <div class="timeline-title">Data Science & AI Intern</div>
+                    <div class="timeline-org">National-level geospatial research institute, Gandhinagar</div>
+                    <div class="timeline-desc">
+                        <ul>
+                            <li>Leading a flood-risk study for a South Asian river basin: delineated 110 sub-basins in GRASS GIS and built a HEC-HMS/HEC-RAS hydraulic digital twin validated against a historical flood event</li>
+                            <li>Built automated satellite rainfall pipelines (Google Earth Engine, NASA APIs); parallelized ERA5 ingestion for ~8.8x higher throughput</li>
+                            <li>Trained a physics-informed neural network (PINN) for rainfall prediction and a SAR-based flood-detection model to validate simulations</li>
+                            <li>Prototyping GNN surrogate models that emulate the hydraulic simulator on new terrain without rebuilding the pipeline</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-date">Jul 2026</div>
+                    <div class="timeline-title">Co-author, Q1 Elsevier Journal</div>
+                    <div class="timeline-org">The Veterinary Journal — Deep Learning for Canine Cardiac Radiography</div>
+                    <div class="timeline-desc">
+                        Second author on a systematic review of automated Vertebral Heart Score estimation,
+                        screening 3,729 records across three databases. EfficientNet-B3/B7 and transfer learning
+                        came out on top for limited veterinary imaging datasets.
+                        <a href="https://doi.org/10.1016/j.tvjl.2026.106797" target="_blank" style="color: var(--accent)">Read the paper →</a>
+                    </div>
+                </div>
                 <div class="timeline-item">
                     <div class="timeline-date">Jul 2025 — Present</div>
                     <div class="timeline-title">M.Tech Data Science</div>
                     <div class="timeline-org">Pandit Deendayal Energy University (PDEU), Gandhinagar</div>
                     <div class="timeline-desc">
-                        GATE 2025 admit. Currently learning how to keep distributed systems from catching fire. 
-                        Focusing on real-time streaming, scalable ML, and the art of writing YAML files.
+                        GATE 2025 admit, AICTE PG Scholarship. CGPA 7.68/10. Focusing on real-time streaming,
+                        scalable ML, and the art of writing YAML files.
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-date">Aug — Oct 2023</div>
                     <div class="timeline-title">Data Science Intern</div>
-                    <div class="timeline-org">Feynaa Lab · Remote</div>
+                    <div class="timeline-org">Feynn Lab · Remote</div>
                     <div class="timeline-desc">
                         <ul>
                             <li>Cleaned datasets that looked like they were scraped by a bot having a bad day</li>
@@ -1067,15 +1298,15 @@
         <hr class="divider">
 
         <section id="contact" class="contact-section">
-            <h2>Want to talk shop?</h2>
+            <h2>Have a project in mind?</h2>
             <p>
-                I'm open to data engineering, ML engineering, and MLOps roles. 
-                Or just send me your worst Spark error log and we'll figure it out together.
+                Tell me what you're trying to do, what you have so far, and when you need it.
+                Rough ideas are welcome.
             </p>
             <div class="contact-links">
-                <a href="mailto:pritmayani359@gmail.com">pritmayani359@gmail.com</a>
+                <a href="mailto:pritmayani359@gmail.com?subject=Freelance%20project">pritmayani359@gmail.com</a>
                 <a href="https://github.com/Prit2341" target="_blank">GitHub</a>
-                <a href="https://linkedin.com/in/prit-mayani" target="_blank">LinkedIn</a>
+                <a href="https://www.linkedin.com/in/prit-mayani-a35b371b9/" target="_blank">LinkedIn</a>
             </div>
         </section>
 
